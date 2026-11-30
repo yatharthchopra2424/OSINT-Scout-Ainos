@@ -1,6 +1,6 @@
 # Verdant Hospitality
 
-*Run `verdant-hospitality_20261127-104318-322` · 2026-11-27T10:43:18.329348+00:00 · source: fixture*
+*Run `verdant-hospitality_20261130-112350-073` · 2026-11-30T11:23:50.083513+00:00 · source: fixture*
 
 **Signal score 10 (Low)**
 
