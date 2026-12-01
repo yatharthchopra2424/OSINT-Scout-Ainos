@@ -1,11 +1,11 @@
 # Watchlist digest
 
-Generated 2026-11-30T11:23:50+00:00 · sources: fixture · extractor: baseline
+Generated 2026-12-01T19:00:34+00:00 · sources: fixture · extractor: baseline
 
 ## Northwind Logistics — 65 (High) · first run
 
 
-## Helio Airways — 25 (Low) · first run
+## Helio Airways — 10 (Low) · first run
 
 
 ## Verdant Hospitality — 10 (Low) · first run
