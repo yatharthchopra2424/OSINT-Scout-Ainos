@@ -1,8 +1,8 @@
 # Watchlist digest
 
-Generated 2026-12-07T11:17:16+00:00 · sources: fixture · extractor: baseline
+Generated 2026-12-08T13:01:04+00:00 · sources: fixture · extractor: baseline
 
-## Northwind Logistics — 65 (High) · first run
+## Northwind Logistics — 35 (Medium) · first run
 
 
 ## Helio Airways — 10 (Low) · first run

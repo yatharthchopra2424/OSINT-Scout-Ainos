@@ -1,10 +1,10 @@
 # Northwind Logistics
 
-*Run `northwind-logistics_20261207-111716-241` · 2026-12-07T11:17:16.261985+00:00 · source: fixture*
+*Run `northwind-logistics_20261208-130104-556` · 2026-12-08T13:01:04.592887+00:00 · source: fixture*
 
-**Signal score 65 (High)**
+**Signal score 35 (Medium)**
 
-Northwind Logistics: 5 verified fact(s) across company profile, funding, hiring, market expansion, partnership. Signal score 65 (High). Every statement below links to the source it was read from.
+Northwind Logistics: 5 verified fact(s) across company profile, funding, hiring, market expansion, partnership. Signal score 35 (Medium). Every statement below links to the source it was read from.
 
 ## Verified facts
 - **company profile** (2026-01-12) — Northwind Logistics is a freight forwarder headquartered in Rotterdam, operating ocean and road freight across 14 countries.  
@@ -19,7 +19,6 @@ Northwind Logistics: 5 verified fact(s) across company profile, funding, hiring,
   <https://tradepress.example/northwind-portlink> · support 1.0
 
 ## Why this score
-- `recent_funding` +30 — Fresh capital means budget to spend. (Northwind Logistics raised 42 million euro in a Series B round on 2026-06-10.)
 - `hiring_surge` +20 — Open roles signal an expanding function with new problems to solve. (Northwind Logistics is hiring across technology and operations, with 38 open roles listed on 2026-07-15.)
 - `market_expansion` +15 — New markets need new systems and local support. (Northwind Logistics expands into South East Asia with a new office in Singapore, announced on 2026-08-02.)
 
