@@ -1,6 +1,6 @@
 # Atlas Freight Systems
 
-*Run `atlas-freight-systems_20261210-164116-693` · 2026-12-10T16:41:16.699451+00:00 · source: fixture*
+*Run `atlas-freight-systems_20261211-175536-290` · 2026-12-11T17:55:36.295574+00:00 · source: fixture*
 
 **Signal score 0 (Low)**
 
