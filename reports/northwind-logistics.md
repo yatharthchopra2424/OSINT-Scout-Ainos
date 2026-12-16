@@ -1,6 +1,6 @@
 # Northwind Logistics
 
-*Run `northwind-logistics_20261215-212846-564` · 2026-12-15T21:28:46.597524+00:00 · source: fixture*
+*Run `northwind-logistics_20261216-132140-284` · 2026-12-16T13:21:40.309415+00:00 · source: fixture*
 
 **Signal score 35 (Medium)**
 
