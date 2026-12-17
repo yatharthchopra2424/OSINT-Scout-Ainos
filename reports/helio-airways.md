@@ -1,6 +1,6 @@
 # Helio Airways
 
-*Run `helio-airways_20261216-132140-314` · 2026-12-16T13:21:40.323974+00:00 · source: fixture*
+*Run `helio-airways_20261217-081651-068` · 2026-12-17T08:16:51.076756+00:00 · source: fixture*
 
 **Signal score 10 (Low)**
 
