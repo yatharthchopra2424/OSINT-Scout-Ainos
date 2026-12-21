@@ -1,6 +1,6 @@
 # Watchlist digest
 
-Generated 2026-12-18T07:57:46+00:00 · sources: fixture · extractor: baseline
+Generated 2026-12-21T08:41:26+00:00 · sources: fixture · extractor: baseline
 
 ## Northwind Logistics — 35 (Medium) · first run
 
