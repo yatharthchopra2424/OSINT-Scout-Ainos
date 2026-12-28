@@ -1,6 +1,6 @@
 # Castor Telecom
 
-*Run `castor-telecom_20261225-085026-792` · 2026-12-25T08:50:26.801211+00:00 · source: fixture*
+*Run `castor-telecom_20261228-093644-735` · 2026-12-28T09:36:44.744942+00:00 · source: fixture*
 
 **Signal score 20 (Low)**
 
