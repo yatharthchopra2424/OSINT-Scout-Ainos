@@ -1,6 +1,6 @@
 # Watchlist digest
 
-Generated 2026-12-28T09:36:44+00:00 · sources: fixture · extractor: baseline
+Generated 2026-12-29T09:20:56+00:00 · sources: fixture · extractor: baseline
 
 ## Northwind Logistics — 35 (Medium) · first run
 
@@ -11,7 +11,7 @@ Generated 2026-12-28T09:36:44+00:00 · sources: fixture · extractor: baseline
 ## Verdant Hospitality — 10 (Low) · first run
 
 
-## Castor Telecom — 20 (Low) · first run
+## Castor Telecom — 0 (Low) · first run
 
 
 ## Atlas Freight Systems — 0 (Low) · first run

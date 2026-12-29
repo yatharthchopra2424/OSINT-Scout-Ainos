@@ -1,10 +1,10 @@
 # Castor Telecom
 
-*Run `castor-telecom_20261228-093644-735` · 2026-12-28T09:36:44.744942+00:00 · source: fixture*
+*Run `castor-telecom_20261229-092056-369` · 2026-12-29T09:20:56.375651+00:00 · source: fixture*
 
-**Signal score 20 (Low)**
+**Signal score 0 (Low)**
 
-Castor Telecom: 3 verified fact(s) across company profile, hiring, layoffs. Signal score 20 (Low). Every statement below links to the source it was read from.
+Castor Telecom: 3 verified fact(s) across company profile, hiring, layoffs. Signal score 0 (Low). Every statement below links to the source it was read from.
 
 ## Verified facts
 - **company profile** (2026-01-30) — Castor Telecom is a telecommunications operator selling mobile and fixed broadband to 11 million subscribers.  
@@ -15,7 +15,7 @@ Castor Telecom: 3 verified fact(s) across company profile, hiring, layoffs. Sign
   <https://telecompress.example/castor-restructuring> · support 1.0
 
 ## Why this score
-- `hiring_surge` +20 — Open roles signal an expanding function with new problems to solve. (Castor Telecom is hiring for 12 open roles in its data and analytics team, listed on 2026-07-01.)
+- no rules fired
 
 ## What changed
 - first run for this account, nothing to compare against
